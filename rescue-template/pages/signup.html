@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RescueHeart | Compassionate Animal Rescue & Adoption</title>
+    <link rel="icon" href="../assets/images/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Varela+Round&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/dark-mode.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+<div id="vault-signup-portal">
+    <div class="signup-card">
+        <header class="signup-header">
+            <h1>Create Account</h1>
+            <p>Join the adventure and start your player journey.</p>
+        </header>
+
+        <div class="social-grid">
+            <a href="https://accounts.google.com/signin" class="social-btn" target="_blank">
+                <img src="https://www.google.com/favicon.ico" alt="Google"> Google
+            </a>
+            <a href="https://www.facebook.com/login" class="social-btn" target="_blank">
+                <img src="https://www.facebook.com/favicon.ico" alt="Facebook"> Facebook
+            </a>
+            <a href="https://twitter.com/login" class="social-btn" target="_blank">
+                <img src="https://abs.twimg.com/favicons/twitter.2.ico" alt="Twitter"> Twitter
+            </a>
+        </div>
+
+        <div class="divider"><span>or continue with email</span></div>
+
+        <form class="auth-form">
+            <div class="field-group">
+                <label>First Name</label>
+                <div class="input-wrapper">
+                    <span class="prefix-icon">👤</span>
+                    <input type="text" placeholder="Enter first name" required>
+                </div>
+            </div>
+
+            <div class="field-group">
+                <label>Last Name</label>
+                <div class="input-wrapper">
+                    <span class="prefix-icon">👤</span>
+                    <input type="text" placeholder="Enter last name" required>
+                </div>
+            </div>
+
+            <div class="field-group">
+                <label>Email Address</label>
+                <div class="input-wrapper">
+                    <span class="prefix-icon">✉</span>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+            </div>
+
+            <div class="field-group">
+                <label>Password</label>
+                <div class="input-wrapper">
+                    <span class="prefix-icon">🔒</span>
+                    <input type="password" id="signup-pass" placeholder="Min. 8 characters" required>
+                    <span class="eye-toggle" onclick="toggleField('signup-pass')"></span>
+                </div>
+            </div>
+
+            <div class="field-group">
+                <label>Confirm Password</label>
+                <div class="input-wrapper">
+                    <span class="prefix-icon">🔒</span>
+                    <input type="password" id="confirm-pass" placeholder="Repeat password" required>
+                    <span class="eye-toggle" onclick="toggleField('confirm-pass')"></span>
+                </div>
+            </div>
+
+            <div class="terms-row">
+                <input type="checkbox" id="agree" required>
+                <label for="agree">I agree to the <span class="gold-text">Terms of Service</span></label>
+            </div>
+
+            <button type="submit" class="submit-btn">Create Account →</button>
+        </form>
+
+        <footer class="signup-footer">
+            <p>Already have an account? <a href="login.html" class="gold-text">Sign In here</a></p>
+            <a href="home1.html" class="back-home">← Back to RescueHeart.com</a>
+        </footer>
+    </div>
+</div>
+
+<script>
+    function toggleField(fieldId) {
+        const p = document.getElementById(fieldId);
+        p.type = p.type === "password" ? "text" : "password";
+    }
+</script>
+
+</body>
+</html>

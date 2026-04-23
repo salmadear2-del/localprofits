@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | RescueHeart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+    <div class="auth-wrapper">
+        <div class="hero-panel">
+            <div class="brand">
+    <a href="home1.html" class="brand-link">
+        <i class="fas fa-heart-pulse"></i>
+        <span>RESCUE<span>HEART</span></span>
+    </a>
+</div>
+
+            <div class="hero-content">
+                <h1>Your Journey to <br> Saving Lives Starts Here</h1>
+                <p>Securely access your adoption applications, volunteer schedule, and message our rescue team directly.</p>
+                
+                <ul class="feature-list">
+                    <li><i class="fas fa-calendar-check"></i> Track adoption status</li>
+                    <li><i class="fas fa-file-signature"></i> Sign digital waivers instantly</li>
+                    <li><i class="fas fa-comments"></i> Message staff directly</li>
+                </ul>
+            </div>
+
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"The rescue portal made managing our adoption process so easy. We love our new furry family member!"</p>
+                <span class="author">— David W.</span>
+            </div>
+        </div>
+
+        <div class="form-panel">
+            <div class="form-container">
+                <div class="header-text">
+                    <h2>Welcome Back</h2>
+                    <p>Sign in to your RescueHeart portal.</p>
+                </div>
+
+                <div class="social-links">
+                    <button class="s-btn"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt=""> Google</button>
+                    <button class="s-btn"><i class="fab fa-facebook" style="color: #1877F2;"></i> Facebook</button>
+                    <button class="s-btn"><i class="fab fa-apple"></i> Apple</button>
+                </div>
+
+                <div class="separator">
+                    <span>or continue with email</span>
+                </div>
+
+                <form class="login-form">
+                    <div class="input-box">
+                        <label>Email Address</label>
+                        <div class="input-field">
+                            <i class="far fa-envelope"></i>
+                            <input type="email" placeholder="your@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Password</label>
+                        <div class="input-field">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="password" placeholder="Enter password" required>
+                            <i class="far fa-eye" id="eyeToggle" style="cursor: pointer;"></i>
+                        </div>
+                    </div>
+
+                    <div class="options-row">
+                        <label class="remember">
+                            <input type="checkbox"> RememberMe
+                        </label>
+                        <a href="#" class="forgot">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Sign In &rarr;</button>
+                </form>
+
+                <p class="signup-link">Don't have an account? <a href="signup.html" class="auth-link">Sign up</a>
+</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const eyeToggle = document.querySelector('#eyeToggle');
+        const passwordInput = document.querySelector('#password');
+
+        eyeToggle.addEventListener('click', function () {
+            // Toggle the type attribute
+            const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+            passwordInput.setAttribute('type', type);
+            
+            // Toggle the eye icon
+            this.classList.toggle('fa-eye');
+            this.classList.toggle('fa-eye-slash');
+        });
+    </script>
+</body>
+</html>
